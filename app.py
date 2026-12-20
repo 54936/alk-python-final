@@ -32,7 +32,7 @@ EXPECTED_LOW, EXPECTED_HIGH = 0.75, 0.85  # hypothesis from README.md: 75-85%
 HYPOTHESIS_WRITTEN_ON = "19 Dec 2026"  # CHECK on GitHub: date of the first commit of README.md
 PROBLEMS_FOUND = [                     # ANTONI: 1-2 real problems from the photos and how tools.py solves them
 ]
-KERAS_COMMENT = "KERAS_COMMENT = (
+KERAS_COMMENT = (
     "The Keras CNN read 82.0% of our digits right and the scikit-learn MLP 77.3%, so the CNN is better "
     "by about 5 percentage points (14 of our 300 digits). "
     "A CNN looks at small 3x3 patches of neighbouring pixels (edges and curves), so it copes better with "
