@@ -32,7 +32,17 @@ EXPECTED_LOW, EXPECTED_HIGH = 0.75, 0.85  # hypothesis from README.md: 75-85%
 HYPOTHESIS_WRITTEN_ON = "19 Dec 2026"  # CHECK on GitHub: date of the first commit of README.md
 PROBLEMS_FOUND = [                     # ANTONI: 1-2 real problems from the photos and how tools.py solves them
 ]
-KERAS_COMMENT = ""                     # MAKSYMILIAN: which is better (CNN or MLP), why, and is it overfitting?
+KERAS_COMMENT = "KERAS_COMMENT = (
+    "The Keras CNN read 82.0% of our digits right and the scikit-learn MLP 77.3%, so the CNN is better "
+    "by about 5 percentage points (14 of our 300 digits). "
+    "A CNN looks at small 3x3 patches of neighbouring pixels (edges and curves), so it copes better with "
+    "digits that are a bit shifted or drawn differently; the MLP treats every pixel on its own. "
+    "In the learning curve the validation loss goes down together with the training loss and does not go up, "
+    "so the CNN is not overfitting. "
+    "The gap to the 97% on the sklearn test digits is not overfitting either: it comes from a different kind of data "
+    "(our pens, paper and photos). "
+    "With only 300 digits from 3 people the difference between the CNN and the MLP is small, "
+    "so we cannot be sure it is real."                     # MAKSYMILIAN: which is better (CNN or MLP), why, and is it overfitting?
 SURPRISE = "We expected 7s and 4s to be the biggest problem, so it surprised us that the most common mistake "
     "was actually reading a 3 as a 9 (8 times). It was also surprising how sensitive the network is: "
     "shifting a digit sideways by just 1 or 2 pixels in Section 5 can make it guess a completely different number." 
