@@ -20,4 +20,8 @@ We take a photo of each page, and Python finds and cuts out every digit
 and makes it 8x8 pixels, the same format as the training data.
 
 ## Who did what
-(we will fill this at the end)
+## Who did what
+- Antoni: the question and hypothesis (README), the data plan, cleaning the photos into 8x8 digits (`tools.py`, `data/our_digits.csv`)
+- **Maksymilian:** the model and the analysis (`model_part.py`: MLP, baseline, chi-square test, "train on two, test on the third"), the Keras CNN (`keras_part.ipynb`, `results/`)
+- **Paulina:** the website (`app.py`, `requirements.txt`), "Try it yourself", "Is our result real?", deployment on Streamlit
+- **All three:** writing and photographing our 100 digits each
