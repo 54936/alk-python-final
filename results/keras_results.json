@@ -1,0 +1,9 @@
+{
+  "metric": "accuracy",
+  "lower_is_better": false,
+  "keras_score": 0.82,
+  "sklearn_score": 0.7733,
+  "sklearn_model": "MLP",
+  "network": "Conv2D 16 (3x3) relu -> MaxPooling2D -> Flatten -> Dense 10 softmax",
+  "epochs": 50
+}
