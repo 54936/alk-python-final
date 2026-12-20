@@ -33,8 +33,12 @@ HYPOTHESIS_WRITTEN_ON = "19 Dec 2026"  # CHECK on GitHub: date of the first comm
 PROBLEMS_FOUND = [                     # ANTONI: 1-2 real problems from the photos and how tools.py solves them
 ]
 KERAS_COMMENT = ""                     # MAKSYMILIAN: which is better (CNN or MLP), why, and is it overfitting?
-SURPRISE = ""                          # ALL: one thing that surprised us
-AI_WRONG = ""                          # ALL: one thing the AI got wrong, and how we noticed
+SURPRISE = "We expected 7s and 4s to be the biggest problem, so it surprised us that the most common mistake "
+    "was actually reading a 3 as a 9 (8 times). It was also surprising how sensitive the network is: "
+    "shifting a digit sideways by just 1 or 2 pixels in Section 5 can make it guess a completely different number." 
+AI_WRONG = "When we first tried to run app.py, it crashed because the code assumed tools.py had a function called "
+    "prepare_digit (ours is called read_one_digit) and forgot to exclude the 'place' column, trying to feed "
+    "65 numbers into a model that only takes 64. We caught it when we tested the app locally and compared app.py with tools.py.""                          # ALL: one thing the AI got wrong, and how we noticed
 MORE_TIME = (
     "collect digits from many more people, all with the same pen; use a higher resolution than 8 × 8; "
     "train the network on our digits too (and on shifted copies of them)."
